@@ -1,0 +1,65 @@
+{
+  "zenMode.fullScreen": false,
+  "zenMode.centerLayout": false,
+  "rubyLsp.rubyVersionManager": {
+    "identifier": "rubyInstaller"
+  },
+  "editor.fontSize": 15,
+  "window.restoreWindows": "none",
+  "github.copilot.editor.enableAutoCompletions": false,
+  "workbench.editorAssociations": {
+    "*.copilotmd": "vscode.markdown.preview.editor",
+    "*.pdf": "default",
+    "*.db": "default",
+    "*.c": "default"
+  },
+  "haskell.manageHLS": "GHCup",
+  "remote.SSH.remotePlatform": {
+    "stu.cs.jmu.edu": "linux"
+  },
+  "github.copilot.nextEditSuggestions.enabled": true,
+  "python.createEnvironment.trigger": "off",
+  "editor.formatOnSave": true,
+  "[c]": {
+    "editor.defaultFormatter": "ms-vscode.cpptools"
+  },
+  "[html]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "explorer.fileNesting.patterns": {
+    "*.ts": "${capture}.js",
+    "*.js": "${capture}.js.map, ${capture}.min.js, ${capture}.d.ts",
+    "*.jsx": "${capture}.js",
+    "*.tsx": "${capture}.ts",
+    "tsconfig.json": "tsconfig.*.json",
+    "package.json": "package-lock.json, yarn.lock, pnpm-lock.yaml, bun.lockb, bun.lock",
+    "*.sqlite": "${capture}.${extname}-*",
+    "*.db": "${capture}.${extname}-*",
+    "*.sqlite3": "${capture}.${extname}-*",
+    "*.db3": "${capture}.${extname}-*",
+    "*.sdb": "${capture}.${extname}-*",
+    "*.s3db": "${capture}.${extname}-*"
+  },
+  "[python]": {
+    "editor.defaultFormatter": "ms-python.autopep8"
+  },
+  "editor.renderWhitespace": "boundary",
+  "[typescriptreact]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "codeium.enableConfig": {
+    "*": true,
+    "python": false
+  },
+  "github.copilot.enable": {
+    "*": false,
+    "plaintext": false,
+    "markdown": false,
+    "scminput": false
+  },
+  "terminal.integrated.cursorStyle": "line",
+  "terminal.integrated.localEchoStyle": "dim",
+  "workbench.colorTheme": "Solarized Dark",
+  "workbench.sideBar.location": "right",
+  "workbench.tree.renderIndentGuides": "always"
+}
